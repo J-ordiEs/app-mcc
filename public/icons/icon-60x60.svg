@@ -1,0 +1,5 @@
+<svg width="60" height="60" xmlns="http://www.w3.org/2000/svg">
+    <rect width="60" height="60" fill="#3b82f6" rx="9"/>
+    <text x="50%" y="50%" font-family="Arial, sans-serif" font-size="24" 
+          fill="white" text-anchor="middle" dy="0.1em" font-weight="bold">M</text>
+  </svg>

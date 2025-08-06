@@ -1,0 +1,5 @@
+<svg width="32" height="32" xmlns="http://www.w3.org/2000/svg">
+    <rect width="32" height="32" fill="#3b82f6" rx="4.8"/>
+    <text x="50%" y="50%" font-family="Arial, sans-serif" font-size="12.8" 
+          fill="white" text-anchor="middle" dy="0.1em" font-weight="bold">M</text>
+  </svg>
